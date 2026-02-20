@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Encuesta de Preferencias de Comida</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2, p {
+      text-align: center;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    .check-group input {
+      width: auto;
+      margin-right: 5px;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 10px;
+      background: black;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Encuesta de Preferencias de Comida</h2>
+  <p>Elaborado por: <strong>Jhoan Campoverde</strong></p>
+
+  <form id="foodSurvey">
+
+    <label>Nombre del Cliente:</label>
+    <input type="text" required>
+
+    <label>¿Qué tipo de comida prefiere?</label>
+    <div class="check-group">
+      <input type="checkbox"> Comida Rápida<br>
+      <input type="checkbox"> Comida Saludable<br>
+      <input type="checkbox"> Comida Tradicional<br>
+      <input type="checkbox"> Comida Vegetariana<br>
+      <input type="checkbox"> Postres<br>
+    </div>
+
+    <label>¿Cuál es su plato favorito?</label>
+    <input type="text" required>
+
+    <label>¿Con qué frecuencia visita restaurantes?</label>
+    <select required>
+      <option value="">Seleccione</option>
+      <option>Diariamente</option>
+      <option>Semanalmente</option>
+      <option>Mensualmente</option>
+      <option>Rara vez</option>
+    </select>
+
+    <label>¿Qué bebida prefiere?</label>
+    <select required>
+      <option value="">Seleccione</option>
+      <option>Gaseosa</option>
+      <option>Jugos Naturales</option>
+      <option>Agua</option>
+      <option>Bebidas Energéticas</option>
+    </select>
+
+    <label>¿Le gustaría ver nuevos platos en el menú?</label>
+    <div class="check-group">
+      <input type="radio" name="newmenu" required> Sí
+      <input type="radio" name="newmenu"> No
+    </div>
+
+    <label>¿Qué tipo de comida le gustaría que agreguemos?</label>
+    <textarea rows="4"></textarea>
+
+    <button type="submit">Enviar Encuesta</button>
+
+  </form>
+</div>
+
+<script>
+  document.getElementById("foodSurvey").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("¡Gracias por completar la encuesta!");
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
